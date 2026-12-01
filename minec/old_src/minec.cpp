@@ -72,7 +72,7 @@ namespace minec
 
         return result;
     }
-
+/*
     std::string get_zlib_error(int err)
     {
         switch (err)
@@ -177,7 +177,7 @@ namespace minec
 
         return true;
     }
-
+*/
     sha1::sha1()
     {
         md = EVP_get_digestbyname("SHA1");
@@ -213,7 +213,7 @@ namespace minec
 
         return result;
     }
-
+/*
     void aes_encrypter::init(const std::vector<uint8_t>& pub_key,
         const std::vector<uint8_t>& v_token, const std::vector<uint8_t>& raw_shared_secret,
         std::vector<uint8_t>& encrypted_shared_secret, std::vector<uint8_t>& encrypted_vtoken)
@@ -274,7 +274,7 @@ namespace minec
 
         return output;
     }
-
+*/
     profile_cosmetics::profile_cosmetics(const nlohmann::json& source)
         : id(source["id"].get<std::string>()), active(source["state"].get<std::string>()=="ACTIVE"),
           url(source["url"].get<std::string>())
@@ -307,7 +307,7 @@ namespace minec
             "\n  skin: " + active_skin->url +
             "\n  cape: " +(active_cape!=nullptr?active_cape->alias:"none")+'\n';
     }
-
+/*
     void packet_buffer::write(uint8_t val, size_t& where, bool insert)
     {
         if (insert)
@@ -505,7 +505,7 @@ namespace minec
     {
         write_var_int(packet_id);
     }
-
+*/
     std::string send_web_request(const std::string& host, const std::string& request, int& error_code)
     {
         system::error_code ec;

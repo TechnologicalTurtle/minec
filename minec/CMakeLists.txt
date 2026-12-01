@@ -18,9 +18,21 @@ target_link_libraries(minec
 target_sources(minec
     PRIVATE
         old_src/minec.cpp
+        source/net/packet.cpp
+        source/net/encryption.cpp
+        source/net/compression.cpp
+        source/net/connection.cpp
+        source/player.cpp
     PUBLIC
     FILE_SET headers
     TYPE HEADERS
     FILES
         old_include/minec.hpp
+        include/minec.hpp
+        include/types.hpp
+        include/net/packet.hpp
+        include/net/encryption.hpp
+        include/net/compression.hpp
+        include/net/connection.hpp
+        include/player.hpp
 )

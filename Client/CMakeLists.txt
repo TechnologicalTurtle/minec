@@ -15,5 +15,5 @@ target_link_libraries(Client
 
 target_sources(Client
     PRIVATE
-        old_main.cpp
+        main.cpp
 )
