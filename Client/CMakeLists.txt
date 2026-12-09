@@ -1,4 +1,4 @@
-cmake_minimum_required(VERSION 3.23)
+cmake_minimum_required(VERSION 4.2)
 
 project(Client)
 
@@ -12,7 +12,6 @@ set_target_properties(Client PROPERTIES
 target_link_libraries(Client
     minec
 )
-
 target_sources(Client
     PRIVATE
         main.cpp
