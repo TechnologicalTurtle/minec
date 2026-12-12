@@ -1,4 +1,3 @@
-// TODO
 module;
 #include <vector>
 #include <cstdint>
@@ -6,13 +5,15 @@ module;
 #include <stdexcept>
 #include <boost/asio/ip/tcp.hpp>
 
-// provides wrapper for vector<uint8_t>; which allows you to easily read and write packets
+// provides wrapper for vector<uint8_t> which allows you to easily read and write packets
 export module minec.net.packet;
-import minec.types;
+export import minec.types;
 import minec.net.compression;
 import minec.net.encryption;
 
-export namespace minec {
+export namespace minec
+{
+    // wrapper for vector<uint8_t> which allows you to easily read and write packets
     class packet_buffer
     {
     private:

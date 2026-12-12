@@ -1,12 +1,16 @@
-#include <bitset>
 #include <iostream>
-import minec.net.packet;
+#include <thread>
+
+import minec.net.connection;
+import minec.player;
 
 int main()
 {
-    minec::packet_buffer packet(0x0);
-    packet.write_string("aaaAAAaAa");
-    for (auto aaa : packet.buffer) {
-        std::cerr << std::bitset<8>(aaa) << ' ';
-    }
+    minec::internal::initialize_asio();
+
+    std::string server = "localhost";
+    minec::player player(server, "test_bot");
+
+    std::this_thread::sleep_for(std::chrono::operator ""ms(5000));
+    std::cerr << "bye\n";
 }
